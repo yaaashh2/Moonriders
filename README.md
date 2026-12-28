@@ -5,6 +5,10 @@
 
 ![Moonriders](https://img.shields.io/badge/MOONRIDERS-JECRC-e63939?style=for-the-badge&logo=data:image/svg+xml;base64,...)
 
+## 📸 Preview
+
+![Moonriders Hero Preview](docs/hero-preview.png)
+
 ---
 
 ## 🚀 Quick Start

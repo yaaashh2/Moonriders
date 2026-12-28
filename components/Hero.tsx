@@ -24,21 +24,9 @@ export default function Hero() {
       id="hero"
       className="relative w-full h-screen overflow-hidden flex items-center justify-center"
     >
-      {/* ── VIDEO BACKGROUND ── */}
+      {/* ── ATMOSPHERIC BACKGROUND ── */}
       <div className="absolute inset-0 z-0">
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          className="video-bg"
-        >
-          {/* Free stock racing video — replace with your own */}
-          <source
-            src="https://cdn.pixabay.com/video/2020/07/30/45349-445042677_large.mp4"
-            type="video/mp4"
-          />
-        </video>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_40%,rgba(230,57,57,0.16),transparent_55%),radial-gradient(circle_at_25%_75%,rgba(247,127,0,0.1),transparent_50%)]" />
         {/* Dark overlay */}
         <div className="absolute inset-0 bg-gradient-to-b from-mr-black/80 via-mr-black/60 to-mr-black z-10" />
         {/* Red tint */}
