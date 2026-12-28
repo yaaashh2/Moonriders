@@ -3,7 +3,6 @@
 import { useRef, useMemo, Suspense, Component, type ReactNode, type ErrorInfo } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import {
-  Environment,
   Float,
   ContactShadows,
 } from "@react-three/drei";
@@ -57,18 +56,18 @@ function Wheel({
         <mesh rotation={[0, 0, Math.PI / 2]}>
           <torusGeometry args={[0.35, 0.15, 16, 32]} />
           <meshStandardMaterial
-            color="#1a1a1a"
-            roughness={0.9}
-            metalness={0.1}
+            color="#2b2b32"
+            roughness={0.75}
+            metalness={0.2}
           />
         </mesh>
         {/* Rim */}
         <mesh rotation={[0, 0, Math.PI / 2]}>
           <cylinderGeometry args={[0.2, 0.2, 0.12, 16]} />
           <meshStandardMaterial
-            color="#333"
+            color="#666875"
             roughness={0.3}
-            metalness={0.9}
+            metalness={0.85}
           />
         </mesh>
         {/* Spokes */}
@@ -173,9 +172,9 @@ function ATVModel() {
       <mesh position={[0, 0.2, 0]}>
         <boxGeometry args={[1.8, 0.25, 0.9]} />
         <meshStandardMaterial
-          color="#1a1a1a"
-          roughness={0.6}
-          metalness={0.7}
+          color="#34343d"
+          roughness={0.5}
+          metalness={0.65}
         />
       </mesh>
 
@@ -183,9 +182,9 @@ function ATVModel() {
       <mesh position={[0, 0.45, 0]}>
         <boxGeometry args={[1.4, 0.3, 0.8]} />
         <meshStandardMaterial
-          color="#111"
-          roughness={0.5}
-          metalness={0.8}
+          color="#26262f"
+          roughness={0.45}
+          metalness={0.7}
         />
       </mesh>
 
@@ -392,25 +391,26 @@ export default function ThreeATV() {
           style={{ background: "transparent" }}
         >
           <Suspense fallback={null}>
-            <ambientLight intensity={0.3} />
+            <ambientLight intensity={0.8} />
+            <hemisphereLight args={["#ffffff", "#e63939", 0.9]} />
             <directionalLight
               position={[5, 5, 5]}
-              intensity={1.5}
+              intensity={2.2}
               color="#ffffff"
               castShadow
             />
             <directionalLight
               position={[-3, 3, -3]}
-              intensity={0.5}
+              intensity={1.1}
               color="#e63939"
             />
-            <pointLight position={[0, 3, 0]} intensity={0.8} color="#f77f00" />
-            <pointLight position={[-2, 1, 0]} intensity={0.4} color="#e63939" />
+            <pointLight position={[0, 3, 2]} intensity={1.2} color="#f77f00" />
+            <pointLight position={[-2, 1, 2]} intensity={0.8} color="#e63939" />
             <spotLight
               position={[3, 5, 3]}
-              angle={0.3}
+              angle={0.4}
               penumbra={1}
-              intensity={1}
+              intensity={1.5}
               color="#fff"
             />
 
@@ -420,14 +420,12 @@ export default function ThreeATV() {
 
             <ContactShadows
               position={[0, -0.7, 0]}
-              opacity={0.4}
+              opacity={0.45}
               scale={8}
               blur={2}
               far={4}
               color="#e63939"
             />
-
-            <Environment preset="night" background={false} />
           </Suspense>
         </Canvas>
       </div>
