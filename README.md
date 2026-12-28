@@ -1,6 +1,6 @@
 # 🏁 Moonriders Motorsports — JECRC Foundation, Jaipur
 
-> The most stunning, cinematic college motorsports website ever built.
+> Interactive 3D college motorsports showcase featuring a procedural Three.js ATV model, telemetry/achievements sections, and smooth scroll choreography.
 > Built with Next.js 15, React 19, TypeScript, Tailwind CSS, Framer Motion, Three.js & Lenis.
 
 ![Moonriders](https://img.shields.io/badge/MOONRIDERS-JECRC-e63939?style=for-the-badge&logo=data:image/svg+xml;base64,...)
